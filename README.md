@@ -17,7 +17,7 @@ Data Engineer building lakehouse pipelines with Databricks, PySpark, dbt and AWS
 - [api-ingestion-kit](https://github.com/varunpatel11/api-ingestion-kit): Python toolkit for config-driven REST API ingestion. YAML connectors, rate limits and quotas, conditional S3 landing (`IfNoneMatch`/`IfMatch` CAS), DuckDB data-quality checks and Temporal orchestration, all tested offline.
 - [streaming-lakehouse-rag](https://github.com/varunpatel11/streaming-lakehouse-rag): Streaming lakehouse on Apache Iceberg with Kafka, PySpark and dbt on DuckDB, plus a LanceDB hybrid search index kept in sync from Iceberg snapshot diffs (synthetic benchmark).
 - [lakehouse-ai-copilot](https://github.com/varunpatel11/lakehouse-ai-copilot): LangGraph workflow guarding, tracing and repairing SQL over DuckDB with SQLGlot read-only guardrails, column-level lineage and data-quality checks via FastAPI and MCP (deterministic rule-based SQL planner for offline CI).
-- [spine](https://github.com/victorlou/spine): Internal YAML-driven ETL framework built at ZURU with 3 teammates and later open-sourced (public history includes the Snapchat Ads connector).
+- [spine](https://github.com/victorlou/spine): Internal YAML-driven ETL framework built at ZURU with 3 teammates and later open-sourced.
 
 ## Tech stack
 
