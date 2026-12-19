@@ -6,10 +6,12 @@ Data Engineer building lakehouse pipelines with Databricks, PySpark, dbt and AWS
 
 - Production retail data pipelines on a Bronze/Silver/Gold (Medallion) lakehouse
 - Config-driven API ingestion with idempotent loads, data-quality and parity checks
-- MCP servers and LangGraph workflows that make data work faster and safer for AI agents
+- Governed data access for AI agents: MCP servers with grants, masking, row filters and audit
+- LangGraph workflows that make data work faster and safer for AI agents
 
 ## Featured projects
 
+- [warded](https://github.com/varunpatel11/warded): Governed semantic layer for AI agents. One MCP and REST gateway over SQLite, DuckDB and Postgres with role grants, column masking, row filters, a read-only SQL guard, sandboxed query workers and an audit log. 1,650+ tests, a 239-case security eval and five rounds of independent security review.
 - [api-ingestion-kit](https://github.com/varunpatel11/api-ingestion-kit): Python toolkit for config-driven REST API ingestion. YAML connectors, rate limits and quotas, idempotent S3 landing, DuckDB data-quality checks and Temporal orchestration, all tested offline.
 - [streaming-lakehouse-rag](https://github.com/varunpatel11/streaming-lakehouse-rag): Streaming lakehouse on Apache Iceberg with Kafka, PySpark and dbt, plus a LanceDB hybrid search index kept in sync from Iceberg snapshot diffs.
 - [lakehouse-ai-copilot](https://github.com/varunpatel11/lakehouse-ai-copilot): LangGraph workflow that guards, traces and repairs SQL over DuckDB, with SQLGlot read-only guardrails, column-level lineage and data-quality checks.
